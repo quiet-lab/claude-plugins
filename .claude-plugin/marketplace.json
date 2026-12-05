@@ -1,0 +1,27 @@
+{
+  "name": "quiet-lab",
+  "owner": { "name": "quiet-lab" },
+  "metadata": { "description": "Плагины Claude Code: handoff, ask-gate, rm-work-allow и duty" },
+  "plugins": [
+    {
+      "name": "handoff",
+      "source": "./plugins/handoff",
+      "description": "Передача незавершённой работы между сессиями: навык /handoff и хук session-handoff.sh"
+    },
+    {
+      "name": "ask-gate",
+      "source": "./plugins/ask-gate",
+      "description": "Ворота вопросов пользователю: ход, закончившийся вопросом в прозе без AskUserQuestion, возвращается агенту один раз"
+    },
+    {
+      "name": "rm-work-allow",
+      "source": "./plugins/rm-work-allow",
+      "description": "Снимает запрос разрешения на rm и rmdir, когда все цели лежат внутри ~/work глубже каталогов первого уровня"
+    },
+    {
+      "name": "duty",
+      "source": { "source": "github", "repo": "quiet-lab/duty" },
+      "description": "Дежурство по проекту: инспекция, вынос задач в workspace herdr, рутина субагентами на дешёвых моделях"
+    }
+  ]
+}
